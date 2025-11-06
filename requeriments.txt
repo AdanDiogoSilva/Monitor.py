@@ -1,0 +1,6 @@
+python-telegram-bot==20.5
+requests
+beautifulsoup4
+Pillow
+selenium
+webdriver-manager
